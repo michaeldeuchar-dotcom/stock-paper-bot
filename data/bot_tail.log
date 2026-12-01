@@ -24,3 +24,5 @@
 2026-12-01 09:30:12 ENTER trend_pullback_cat long 3 CAT @ 589.61 stop 588.43 tp 591.97 | 5m uptrend (EMA20>EMA50 by 0.58%), dipped to EMA20 588.42, green close
 2026-12-01 09:31:12 ENTER volume_spike_meta long 3 META @ 651.43 stop 649.47 tp 655.33 | volume 5.5x avg, close 651.29 > 30-min high 650.08
 2026-12-01 09:32:12 HEARTBEAT phase=trading cycle=81 open=4 errors=0 max_lag=12s fleet_pnl=$-126.26
+2026-12-01 09:37:12 HEARTBEAT phase=trading cycle=86 open=4 errors=0 max_lag=-35s fleet_pnl=$-126.26
+2026-12-01 09:42:12 HEARTBEAT phase=trading cycle=91 open=4 errors=0 max_lag=-44s fleet_pnl=$-126.26
