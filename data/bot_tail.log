@@ -14,3 +14,5 @@
 2026-12-01 08:57:12 HEARTBEAT phase=trading cycle=46 open=1 errors=0 max_lag=-41s fleet_pnl=$-118.34
 2026-12-01 09:00:12 ENTER momentum_hhll_nvda short 12 NVDA @ 157.00 stop 157.63 tp 155.74 | 1h -1.11%, eff 22%, LL 2/3 LH 2/3, down/up vol 2.18x
 2026-12-01 09:02:12 HEARTBEAT phase=trading cycle=51 open=2 errors=0 max_lag=12s fleet_pnl=$-118.34
+2026-12-01 09:07:12 HEARTBEAT phase=trading cycle=56 open=2 errors=0 max_lag=-53s fleet_pnl=$-118.34
+2026-12-01 09:12:12 HEARTBEAT phase=trading cycle=61 open=2 errors=0 max_lag=12s fleet_pnl=$-118.34
