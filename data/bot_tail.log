@@ -74,3 +74,7 @@
 2026-12-01 12:42:11 HEARTBEAT phase=trading cycle=271 open=2 errors=0 max_lag=-51s fleet_pnl=$-116.11
 2026-12-01 12:47:11 HEARTBEAT phase=trading cycle=276 open=2 errors=0 max_lag=-53s fleet_pnl=$-116.11
 2026-12-01 12:52:11 HEARTBEAT phase=trading cycle=281 open=2 errors=0 max_lag=-53s fleet_pnl=$-116.11
+2026-12-01 12:55:11 EXIT  vwap_pullback_msft short 4 MSFT @ 475.76 (flat by close) pnl $+6.44
+2026-12-01 12:55:11 EXIT  eod_momentum_ko short 21 KO @ 94.06 (flat by close) pnl $-3.73
+2026-12-01 12:57:11 HEARTBEAT phase=trading cycle=286 open=0 errors=0 max_lag=-52s fleet_pnl=$-113.40
+2026-12-01 13:00:11 session over, all flat; exiting
