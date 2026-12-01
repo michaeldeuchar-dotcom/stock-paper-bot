@@ -5,3 +5,5 @@
 2026-12-01 08:17:12 HEARTBEAT phase=trading cycle=6 open=2 errors=0 max_lag=-45s fleet_pnl=$-110.36
 2026-12-01 08:22:12 EXIT  momentum_hhll_nvda long 12 NVDA @ 157.68 (stop) pnl $-7.98
 2026-12-01 08:22:12 HEARTBEAT phase=trading cycle=11 open=1 errors=0 max_lag=-53s fleet_pnl=$-118.34
+2026-12-01 08:27:12 HEARTBEAT phase=trading cycle=16 open=1 errors=0 max_lag=-49s fleet_pnl=$-118.34
+2026-12-01 08:32:12 HEARTBEAT phase=trading cycle=21 open=1 errors=0 max_lag=-50s fleet_pnl=$-118.34
