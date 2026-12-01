@@ -1,0 +1,2 @@
+bot,symbol,strategy,side,shares,date,entry_ts,entry_px,exit_ts,exit_px,pnl_usd,pnl_pct,won,exit_reason,entry_reason,hold_min,equity_after
+bb_squeeze_jnj,JNJ,bb_squeeze,short,7,2026-12-01,2026-12-01T11:35:00,267.1716,2026-12-01T12:35:00,266.8634,2.16,0.115,1,time stop,"squeeze (bw<=0.62%) then 5m close 267.23 below lower band 267.59, vol 1.3x",60.0,10002.16
