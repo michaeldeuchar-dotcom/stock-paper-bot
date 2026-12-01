@@ -41,3 +41,7 @@
 2026-12-01 10:32:12 HEARTBEAT phase=trading cycle=141 open=3 errors=0 max_lag=-52s fleet_pnl=$-119.18
 2026-12-01 10:37:12 HEARTBEAT phase=trading cycle=146 open=3 errors=0 max_lag=12s fleet_pnl=$-119.18
 2026-12-01 10:42:12 HEARTBEAT phase=trading cycle=151 open=3 errors=0 max_lag=-39s fleet_pnl=$-119.18
+2026-12-01 10:46:12 EXIT  trend_pullback_cat long 3 CAT @ 591.85 (target) pnl $+6.72
+2026-12-01 10:47:12 HEARTBEAT phase=trading cycle=156 open=2 errors=0 max_lag=-41s fleet_pnl=$-112.46
+2026-12-01 10:50:12 EXIT  rel_strength_wmt short 15 WMT @ 127.13 (time stop) pnl $+2.09
+2026-12-01 10:52:12 HEARTBEAT phase=trading cycle=161 open=1 errors=0 max_lag=12s fleet_pnl=$-110.37
