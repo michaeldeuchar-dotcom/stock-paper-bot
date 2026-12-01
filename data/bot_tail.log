@@ -52,3 +52,6 @@
 2026-12-01 11:17:12 HEARTBEAT phase=trading cycle=186 open=1 errors=0 max_lag=-51s fleet_pnl=$-110.37
 2026-12-01 11:21:12 ENTER vwap_pullback_msft short 4 MSFT @ 477.36 stop 478.56 tp 474.98 | downtrend (day -1.44%, VWAP falling) bounced to VWAP 477.61, red bar
 2026-12-01 11:22:12 HEARTBEAT phase=trading cycle=191 open=2 errors=0 max_lag=-50s fleet_pnl=$-110.37
+2026-12-01 11:27:12 HEARTBEAT phase=trading cycle=196 open=2 errors=0 max_lag=-44s fleet_pnl=$-110.37
+2026-12-01 11:32:12 EXIT  momentum_hhll_nvda short 12 NVDA @ 157.29 (stop) pnl $-7.90
+2026-12-01 11:32:12 HEARTBEAT phase=trading cycle=201 open=1 errors=0 max_lag=12s fleet_pnl=$-118.27
