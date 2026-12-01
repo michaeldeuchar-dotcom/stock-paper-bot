@@ -55,3 +55,7 @@
 2026-12-01 11:27:12 HEARTBEAT phase=trading cycle=196 open=2 errors=0 max_lag=-44s fleet_pnl=$-110.37
 2026-12-01 11:32:12 EXIT  momentum_hhll_nvda short 12 NVDA @ 157.29 (stop) pnl $-7.90
 2026-12-01 11:32:12 HEARTBEAT phase=trading cycle=201 open=1 errors=0 max_lag=12s fleet_pnl=$-118.27
+2026-12-01 11:35:12 ENTER bb_squeeze_jnj short 7 JNJ @ 267.17 stop 267.97 tp 265.57 | squeeze (bw<=0.62%) then 5m close 267.23 below lower band 267.59, vol 1.3x
+2026-12-01 11:37:12 HEARTBEAT phase=trading cycle=206 open=2 errors=0 max_lag=-51s fleet_pnl=$-118.27
+2026-12-01 11:41:12 ENTER eod_momentum_ko short 21 KO @ 93.89 stop 94.12 tp 93.42 | EOD momentum down: day -1.35%, last 45m -0.23%, near low 93.82, below VWAP
+2026-12-01 11:42:12 HEARTBEAT phase=trading cycle=211 open=3 errors=0 max_lag=-45s fleet_pnl=$-118.27
