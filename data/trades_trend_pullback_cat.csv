@@ -15,3 +15,4 @@ trend_pullback_cat,CAT,trend_pullback,long,3,2026-11-30,2026-11-30T08:50:00,578.
 trend_pullback_cat,CAT,trend_pullback,long,3,2026-11-30,2026-11-30T11:15:00,578.0256,2026-11-30T11:20:00,576.7541,-3.81,-0.22,0,stop,"5m uptrend (EMA20>EMA50 by 0.28%), dipped to EMA20 577.37, green close",5.0,9986.77
 trend_pullback_cat,CAT,trend_pullback,long,3,2026-12-01,2026-12-01T09:30:00,589.6129,2026-12-01T10:45:00,591.853,6.72,0.38,1,target,"5m uptrend (EMA20>EMA50 by 0.58%), dipped to EMA20 588.42, green close",75.0,9993.49
 trend_pullback_cat,CAT,trend_pullback,long,3,2026-12-02,2026-12-02T07:05:00,599.6699,2026-12-02T07:08:00,598.3509,-3.96,-0.22,0,stop,"5m uptrend (EMA20>EMA50 by 0.33%), dipped to EMA20 593.36, green close",3.0,9989.53
+trend_pullback_cat,CAT,trend_pullback,long,3,2026-12-02,2026-12-02T08:10:00,593.8788,2026-12-02T08:19:00,592.5725,-3.92,-0.22,0,stop,"5m uptrend (EMA20>EMA50 by 0.13%), dipped to EMA20 592.58, green close",9.0,9985.61
