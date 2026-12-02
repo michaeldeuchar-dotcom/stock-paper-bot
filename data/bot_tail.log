@@ -88,3 +88,6 @@
 2026-12-02 11:28:13 HEARTBEAT phase=trading cycle=301 open=2 errors=0 max_lag=-45s fleet_pnl=$-163.02
 2026-12-02 11:33:11 HEARTBEAT phase=trading cycle=306 open=2 errors=0 max_lag=-46s fleet_pnl=$-163.02
 2026-12-02 11:38:11 HEARTBEAT phase=trading cycle=311 open=2 errors=0 max_lag=-49s fleet_pnl=$-163.02
+2026-12-02 11:43:11 HEARTBEAT phase=trading cycle=316 open=2 errors=0 max_lag=-45s fleet_pnl=$-163.02
+2026-12-02 11:45:11 ENTER bb_squeeze_jnj short 7 JNJ @ 267.14 stop 267.94 tp 265.54 | squeeze (bw<=0.58%) then 5m close 267.19 below lower band 267.35, vol 1.6x
+2026-12-02 11:48:11 HEARTBEAT phase=trading cycle=321 open=3 errors=0 max_lag=-46s fleet_pnl=$-163.02
