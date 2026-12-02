@@ -13,3 +13,6 @@
 2026-12-02 07:00:11 EXIT  gap_fade_xom short 12 XOM @ 164.08 (stop) pnl $-8.24
 2026-12-02 07:03:11 HEARTBEAT phase=trading cycle=36 open=1 errors=0 max_lag=-51s fleet_pnl=$-121.64
 2026-12-02 07:05:11 ENTER trend_pullback_cat long 3 CAT @ 599.67 stop 598.47 tp 602.07 | 5m uptrend (EMA20>EMA50 by 0.33%), dipped to EMA20 593.36, green close
+2026-12-02 07:08:11 EXIT  trend_pullback_cat long 3 CAT @ 598.35 (stop) pnl $-3.96
+2026-12-02 07:08:11 HEARTBEAT phase=trading cycle=41 open=1 errors=0 max_lag=-41s fleet_pnl=$-125.59
+2026-12-02 07:13:11 HEARTBEAT phase=trading cycle=46 open=1 errors=0 max_lag=12s fleet_pnl=$-125.59
