@@ -12,3 +12,4 @@ rel_strength_wmt,WMT,rel_strength,long,15,2026-11-30,2026-11-30T11:40:00,129.745
 rel_strength_wmt,WMT,rel_strength,short,15,2026-12-01,2026-12-01T09:20:00,127.2645,2026-12-01T10:50:00,127.1254,2.09,0.109,1,time stop,"1h stock -0.44% vs SPY -0.05% (rel -0.39%), below VWAP 127.80",90.0,10010.34
 rel_strength_wmt,WMT,rel_strength,long,15,2026-12-02,2026-12-02T07:40:00,128.2156,2026-12-02T08:09:00,127.8054,-6.15,-0.32,0,stop,"1h stock +0.82% vs SPY +0.05% (rel +0.77%), above VWAP 128.04",29.0,10004.19
 rel_strength_wmt,WMT,rel_strength,short,15,2026-12-02,2026-12-02T08:45:00,127.9644,2026-12-02T10:15:00,128.1144,-2.25,-0.117,0,time stop,"1h stock -0.24% vs SPY +0.08% (rel -0.33%), below VWAP 128.00",90.0,10001.94
+rel_strength_wmt,WMT,rel_strength,short,15,2026-12-02,2026-12-02T10:45:00,127.622,2026-12-02T11:57:00,126.8816,11.11,0.58,1,target,"1h stock -0.46% vs SPY -0.12% (rel -0.34%), below VWAP 128.01",72.0,10013.04
