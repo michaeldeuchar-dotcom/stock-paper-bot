@@ -7,3 +7,5 @@
 2026-12-02 06:43:11 HEARTBEAT phase=trading cycle=16 open=0 errors=0 max_lag=-49s fleet_pnl=$-113.40
 2026-12-02 06:46:11 ENTER gap_fade_xom short 12 XOM @ 163.40 stop 164.05 tp 162.34 | gap up +1.86% failing (below open 165.12 & VWAP 164.23), fade toward 162.11
 2026-12-02 06:47:11 ENTER gap_and_go_jpm long 6 JPM @ 327.94 stop 325.97 tp 331.87 | gap up +0.65%, broke 15-min high 327.85, above VWAP 326.00
+2026-12-02 06:48:11 HEARTBEAT phase=trading cycle=21 open=2 errors=0 max_lag=-50s fleet_pnl=$-113.40
+2026-12-02 06:53:11 HEARTBEAT phase=trading cycle=26 open=2 errors=0 max_lag=-51s fleet_pnl=$-113.40
