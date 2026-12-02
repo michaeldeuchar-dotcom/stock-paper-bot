@@ -84,3 +84,5 @@
 2026-12-02 11:08:11 HEARTBEAT phase=trading cycle=281 open=2 errors=0 max_lag=-43s fleet_pnl=$-163.02
 2026-12-02 11:13:11 HEARTBEAT phase=trading cycle=286 open=2 errors=0 max_lag=12s fleet_pnl=$-163.02
 2026-12-02 11:18:11 HEARTBEAT phase=trading cycle=291 open=2 errors=0 max_lag=12s fleet_pnl=$-163.02
+2026-12-02 11:23:11 HEARTBEAT phase=trading cycle=296 open=2 errors=0 max_lag=-44s fleet_pnl=$-163.02
+2026-12-02 11:28:13 HEARTBEAT phase=trading cycle=301 open=2 errors=0 max_lag=-45s fleet_pnl=$-163.02
