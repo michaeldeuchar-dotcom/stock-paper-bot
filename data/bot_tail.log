@@ -64,3 +64,7 @@
 2026-12-02 09:58:11 HEARTBEAT phase=trading cycle=211 open=2 errors=0 max_lag=-43s fleet_pnl=$-163.09
 2026-12-02 10:03:11 HEARTBEAT phase=trading cycle=216 open=2 errors=0 max_lag=-37s fleet_pnl=$-163.09
 2026-12-02 10:08:11 HEARTBEAT phase=trading cycle=221 open=2 errors=0 max_lag=12s fleet_pnl=$-163.09
+2026-12-02 10:13:11 HEARTBEAT phase=trading cycle=226 open=2 errors=0 max_lag=12s fleet_pnl=$-163.09
+2026-12-02 10:15:11 EXIT  momentum_hhll_nvda long 13 NVDA @ 152.26 (time stop) pnl $+8.50
+2026-12-02 10:15:11 EXIT  rel_strength_wmt short 15 WMT @ 128.11 (time stop) pnl $-2.25
+2026-12-02 10:18:11 HEARTBEAT phase=trading cycle=231 open=0 errors=0 max_lag=-46s fleet_pnl=$-156.83
