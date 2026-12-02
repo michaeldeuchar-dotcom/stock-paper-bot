@@ -1,3 +1,4 @@
 bot,symbol,strategy,side,shares,date,entry_ts,entry_px,exit_ts,exit_px,pnl_usd,pnl_pct,won,exit_reason,entry_reason,hold_min,equity_after
 gap_and_go_jpm,JPM,gap_go,short,6,2026-11-24,2026-11-24T07:46:00,313.7572,2026-11-24T07:58:00,315.7781,-12.13,-0.644,0,stop (gap),"gap down -0.61%, broke 15-min low 314.00, below VWAP 316.41",12.0,9987.87
 gap_and_go_jpm,JPM,gap_go,long,6,2026-11-27,2026-11-27T07:41:00,323.9148,2026-11-27T09:55:00,323.0054,-5.46,-0.281,0,flat by close,"gap up +1.55%, broke 15-min high 323.61, above VWAP 322.44",134.0,9982.42
+gap_and_go_jpm,JPM,gap_go,long,6,2026-12-02,2026-12-02T06:47:00,327.9356,2026-12-02T08:43:00,325.9028,-12.2,-0.62,0,stop,"gap up +0.65%, broke 15-min high 327.85, above VWAP 326.00",116.0,9970.22
