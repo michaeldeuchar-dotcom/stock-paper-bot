@@ -37,3 +37,6 @@
 2026-12-03 10:17:12 HEARTBEAT phase=trading cycle=106 open=4 errors=0 max_lag=-38s fleet_pnl=$-160.15
 2026-12-03 10:21:12 EXIT  momentum_hhll_nvda short 13 NVDA @ 149.34 (target) pnl $+15.26
 2026-12-03 10:22:12 HEARTBEAT phase=trading cycle=111 open=3 errors=0 max_lag=12s fleet_pnl=$-144.89
+2026-12-03 10:27:12 HEARTBEAT phase=trading cycle=116 open=3 errors=0 max_lag=12s fleet_pnl=$-144.89
+2026-12-03 10:30:12 EXIT  gap_fade_xom long 12 XOM @ 162.26 (time stop) pnl $+1.80
+2026-12-03 10:32:12 HEARTBEAT phase=trading cycle=121 open=2 errors=0 max_lag=-49s fleet_pnl=$-143.09

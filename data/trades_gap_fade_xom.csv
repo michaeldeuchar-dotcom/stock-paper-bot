@@ -2,3 +2,4 @@ bot,symbol,strategy,side,shares,date,entry_ts,entry_px,exit_ts,exit_px,pnl_usd,p
 gap_fade_xom,XOM,gap_fade,long,12,2026-11-23,2026-11-23T07:09:00,159.0418,2026-11-23T07:17:00,158.3739,-8.01,-0.42,0,stop,"gap down -1.27% failing (above open 157.94 & VWAP 158.43), fade toward 159.97",8.0,9991.99
 gap_fade_xom,XOM,gap_fade,short,12,2026-12-01,2026-12-01T08:10:00,162.9524,2026-12-01T10:10:00,162.4225,6.36,0.325,1,time stop,"gap up +1.88% failing (below open 164.49 & VWAP 163.84), fade toward 161.45",120.0,9998.34
 gap_fade_xom,XOM,gap_fade,short,12,2026-12-02,2026-12-02T06:46:00,163.3973,2026-12-02T07:00:00,164.0837,-8.24,-0.42,0,stop,"gap up +1.86% failing (below open 165.12 & VWAP 164.23), fade toward 162.11",14.0,9990.11
+gap_fade_xom,XOM,gap_fade,long,12,2026-12-03,2026-12-03T08:30:00,162.1074,2026-12-03T10:30:00,162.2575,1.8,0.093,1,time stop,"gap down -1.23% failing (above open 161.07 & VWAP 162.06), fade toward 163.07",120.0,9991.91
