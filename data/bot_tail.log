@@ -4,3 +4,8 @@
 2026-12-03 08:32:52 HEARTBEAT phase=trading cycle=1 open=2 errors=0 max_lag=-31s fleet_pnl=$-154.39
 2026-12-03 08:37:12 HEARTBEAT phase=trading cycle=6 open=2 errors=0 max_lag=-46s fleet_pnl=$-154.39
 2026-12-03 08:42:12 HEARTBEAT phase=trading cycle=11 open=2 errors=0 max_lag=-52s fleet_pnl=$-154.39
+2026-12-03 08:47:11 EXIT  vwap_pullback_msft short 4 MSFT @ 467.99 (stop) pnl $-5.04
+2026-12-03 08:47:12 HEARTBEAT phase=trading cycle=16 open=1 errors=0 max_lag=-49s fleet_pnl=$-159.43
+2026-12-03 08:49:11 ENTER orb_aapl short 5 AAPL @ 344.79 stop 346.69 tp 341.94 | ORB down: close 344.86 < 15-min low 345.62 (range 1.10%)
+2026-12-03 08:50:12 ENTER momentum_hhll_nvda long 13 NVDA @ 151.07 stop 150.47 tp 152.28 | 1h +1.61%, eff 17%, HH 2/3 HL 3/3, up/down vol 2.01x
+2026-12-03 08:52:11 HEARTBEAT phase=trading cycle=21 open=3 errors=0 max_lag=-42s fleet_pnl=$-159.43

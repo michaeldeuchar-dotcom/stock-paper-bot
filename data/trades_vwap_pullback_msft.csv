@@ -17,3 +17,4 @@ vwap_pullback_msft,MSFT,vwap_pullback,long,4,2026-11-30,2026-11-30T07:40:00,495.
 vwap_pullback_msft,MSFT,vwap_pullback,short,4,2026-11-30,2026-11-30T08:16:00,492.8714,2026-11-30T08:45:00,490.5051,9.47,0.48,1,target,"downtrend (day -0.33%, VWAP falling) bounced to VWAP 493.79, red bar",29.0,10020.49
 vwap_pullback_msft,MSFT,vwap_pullback,short,4,2026-12-01,2026-12-01T11:21:00,477.3645,2026-12-01T12:55:00,475.7551,6.44,0.337,1,flat by close,"downtrend (day -1.44%, VWAP falling) bounced to VWAP 477.61, red bar",94.0,10026.92
 vwap_pullback_msft,MSFT,vwap_pullback,short,4,2026-12-02,2026-12-02T08:01:00,472.6555,2026-12-02T09:25:00,473.9319,-5.11,-0.27,0,stop,"downtrend (day -0.67%, VWAP falling) bounced to VWAP 472.79, red bar",84.0,10021.82
+vwap_pullback_msft,MSFT,vwap_pullback,short,4,2026-12-03,2026-12-03T08:30:00,466.7266,2026-12-03T08:47:00,467.987,-5.04,-0.27,0,stop,"downtrend (day -0.59%, VWAP falling) bounced to VWAP 467.68, red bar",17.0,10016.78
