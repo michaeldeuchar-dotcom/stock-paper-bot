@@ -76,3 +76,7 @@
 2026-12-03 12:42:12 HEARTBEAT phase=trading cycle=251 open=2 errors=0 max_lag=-53s fleet_pnl=$-166.53
 2026-12-03 12:47:12 HEARTBEAT phase=trading cycle=256 open=2 errors=0 max_lag=-50s fleet_pnl=$-166.53
 2026-12-03 12:52:12 HEARTBEAT phase=trading cycle=261 open=2 errors=0 max_lag=-53s fleet_pnl=$-166.53
+2026-12-03 12:55:12 EXIT  orb_aapl short 5 AAPL @ 346.32 (flat by close) pnl $-7.64
+2026-12-03 12:55:12 EXIT  rel_strength_wmt short 15 WMT @ 125.92 (flat by close) pnl $-1.06
+2026-12-03 12:57:12 HEARTBEAT phase=trading cycle=266 open=0 errors=0 max_lag=-54s fleet_pnl=$-175.22
+2026-12-03 13:00:12 session over, all flat; exiting
