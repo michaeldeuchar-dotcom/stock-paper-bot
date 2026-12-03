@@ -8,3 +8,4 @@ volume_spike_meta,META,vol_spike,long,3,2026-11-25,2026-11-25T10:48:00,607.7315,
 volume_spike_meta,META,vol_spike,long,3,2026-12-01,2026-12-01T09:31:00,651.4252,2026-12-01T10:01:00,651.6646,0.72,0.037,1,time stop,"volume 5.5x avg, close 651.29 > 30-min high 650.08",30.0,9966.29
 volume_spike_meta,META,vol_spike,long,3,2026-12-02,2026-12-02T08:47:00,645.089,2026-12-02T09:03:00,643.0251,-6.19,-0.32,0,stop,"volume 3.6x avg, close 644.96 > 30-min high 644.88",16.0,9960.1
 volume_spike_meta,META,vol_spike,long,3,2026-12-02,2026-12-02T11:06:00,644.7189,2026-12-02T11:08:00,642.6562,-6.19,-0.32,0,stop,"volume 22.1x avg, close 644.59 > 30-min high 644.20",2.0,9953.91
+volume_spike_meta,META,vol_spike,short,3,2026-12-03,2026-12-03T10:00:00,630.1845,2026-12-03T10:04:00,632.2015,-6.05,-0.32,0,stop,"volume 5.9x avg, close 630.31 < 30-min low 630.76",4.0,9947.86

@@ -28,3 +28,9 @@
 2026-12-03 09:57:12 HEARTBEAT phase=trading cycle=86 open=3 errors=0 max_lag=-50s fleet_pnl=$-148.07
 2026-12-03 10:00:12 ENTER volume_spike_meta short 3 META @ 630.18 stop 632.08 tp 626.40 | volume 5.9x avg, close 630.31 < 30-min low 630.76
 2026-12-03 10:02:12 HEARTBEAT phase=trading cycle=91 open=4 errors=0 max_lag=-50s fleet_pnl=$-148.07
+2026-12-03 10:04:12 EXIT  volume_spike_meta short 3 META @ 632.20 (stop) pnl $-6.05
+2026-12-03 10:04:12 EXIT  rel_strength_wmt short 15 WMT @ 125.93 (stop) pnl $-6.03
+2026-12-03 10:07:11 HEARTBEAT phase=trading cycle=96 open=2 errors=0 max_lag=-46s fleet_pnl=$-160.15
+2026-12-03 10:10:12 ENTER momentum_hhll_nvda short 13 NVDA @ 150.51 stop 151.11 tp 149.31 | 1h -1.01%, eff 16%, LL 2/3 LH 2/3, down/up vol 1.51x
+2026-12-03 10:10:12 ENTER bb_squeeze_jnj long 7 JNJ @ 264.41 stop 263.61 tp 265.99 | squeeze (bw<=0.55%) then 5m close 264.36 above upper band 264.19, vol 1.2x
+2026-12-03 10:12:12 HEARTBEAT phase=trading cycle=101 open=4 errors=0 max_lag=-44s fleet_pnl=$-160.15
