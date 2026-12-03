@@ -45,3 +45,7 @@
 2026-12-03 10:37:12 HEARTBEAT phase=trading cycle=126 open=4 errors=0 max_lag=-51s fleet_pnl=$-143.09
 2026-12-03 10:42:12 EXIT  trend_pullback_cat long 3 CAT @ 599.68 (stop) pnl $-3.97
 2026-12-03 10:42:12 HEARTBEAT phase=trading cycle=131 open=3 errors=0 max_lag=-43s fleet_pnl=$-147.05
+2026-12-03 10:47:12 HEARTBEAT phase=trading cycle=136 open=3 errors=0 max_lag=-51s fleet_pnl=$-147.05
+2026-12-03 10:50:12 EXIT  momentum_hhll_nvda short 13 NVDA @ 150.17 (stop) pnl $-8.17
+2026-12-03 10:51:12 EXIT  bb_squeeze_jnj long 7 JNJ @ 263.56 (stop) pnl $-5.92
+2026-12-03 10:52:12 HEARTBEAT phase=trading cycle=141 open=1 errors=0 max_lag=-49s fleet_pnl=$-161.14
