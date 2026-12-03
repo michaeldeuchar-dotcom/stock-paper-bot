@@ -18,3 +18,4 @@ momentum_hhll_nvda,NVDA,momentum,short,12,2026-12-01,2026-12-01T09:00:00,156.998
 momentum_hhll_nvda,NVDA,momentum,short,12,2026-12-01,2026-12-01T10:20:00,156.6287,2026-12-01T11:32:00,157.2866,-7.9,-0.42,0,stop,"1h -0.55%, eff 15%, LL 2/3 LH 3/3, down/up vol 1.31x",72.0,9907.1
 momentum_hhll_nvda,NVDA,momentum,long,13,2026-12-02,2026-12-02T08:45:00,151.6103,2026-12-02T10:15:00,152.2645,8.5,0.432,1,time stop,"1h +0.71%, eff 17%, HH 2/3 HL 2/3, up/down vol 1.22x",90.0,9915.61
 momentum_hhll_nvda,NVDA,momentum,long,13,2026-12-02,2026-12-02T10:20:00,152.7706,2026-12-02T11:50:00,152.7095,-0.79,-0.04,0,time stop,"1h +0.89%, eff 21%, HH 2/3 HL 3/3, up/down vol 16.09x",90.0,9914.81
+momentum_hhll_nvda,NVDA,momentum,long,13,2026-12-03,2026-12-03T08:50:00,151.0702,2026-12-03T09:10:00,152.2483,15.32,0.78,1,target,"1h +1.61%, eff 17%, HH 2/3 HL 3/3, up/down vol 2.01x",20.0,9930.13
