@@ -1,14 +1,6 @@
-2026-12-02 12:08:48 bot start: 12 paper bots, symbols ['AAPL', 'AMZN', 'CAT', 'JNJ', 'JPM', 'KO', 'META', 'MSFT', 'NVDA', 'SPY', 'TSLA', 'WMT', 'XOM']; PAPER ONLY
-2026-12-02 12:08:55 HEARTBEAT phase=trading cycle=1 open=1 errors=0 max_lag=-50s fleet_pnl=$-152.71
-2026-12-02 12:13:12 HEARTBEAT phase=trading cycle=6 open=1 errors=0 max_lag=12s fleet_pnl=$-152.71
-2026-12-02 12:18:12 HEARTBEAT phase=trading cycle=11 open=1 errors=0 max_lag=123s fleet_pnl=$-152.71
-2026-12-02 12:23:12 HEARTBEAT phase=trading cycle=16 open=1 errors=0 max_lag=-48s fleet_pnl=$-152.71
-2026-12-02 12:28:11 HEARTBEAT phase=trading cycle=21 open=1 errors=0 max_lag=12s fleet_pnl=$-152.71
-2026-12-02 12:33:11 HEARTBEAT phase=trading cycle=26 open=1 errors=0 max_lag=-46s fleet_pnl=$-152.71
-2026-12-02 12:38:11 HEARTBEAT phase=trading cycle=31 open=1 errors=0 max_lag=88s fleet_pnl=$-152.71
-2026-12-02 12:43:11 HEARTBEAT phase=trading cycle=36 open=1 errors=0 max_lag=-53s fleet_pnl=$-152.71
-2026-12-02 12:45:11 EXIT  bb_squeeze_jnj short 7 JNJ @ 267.38 (time stop) pnl $-1.68
-2026-12-02 12:48:11 HEARTBEAT phase=trading cycle=41 open=0 errors=0 max_lag=-53s fleet_pnl=$-154.39
-2026-12-02 12:53:11 HEARTBEAT phase=trading cycle=46 open=0 errors=0 max_lag=12s fleet_pnl=$-154.39
-2026-12-02 12:58:12 HEARTBEAT phase=trading cycle=51 open=0 errors=0 max_lag=-49s fleet_pnl=$-154.39
-2026-12-02 13:00:11 session over, all flat; exiting
+2026-12-03 08:32:45 bot start: 12 paper bots, symbols ['AAPL', 'AMZN', 'CAT', 'JNJ', 'JPM', 'KO', 'META', 'MSFT', 'NVDA', 'SPY', 'TSLA', 'WMT', 'XOM']; PAPER ONLY
+2026-12-03 08:32:52 ENTER vwap_pullback_msft short 4 MSFT @ 466.73 stop 467.89 tp 464.39 | downtrend (day -0.59%, VWAP falling) bounced to VWAP 467.68, red bar
+2026-12-03 08:32:52 ENTER gap_fade_xom long 12 XOM @ 162.11 stop 161.46 tp 162.90 | gap down -1.23% failing (above open 161.07 & VWAP 162.06), fade toward 163.07
+2026-12-03 08:32:52 HEARTBEAT phase=trading cycle=1 open=2 errors=0 max_lag=-31s fleet_pnl=$-154.39
+2026-12-03 08:37:12 HEARTBEAT phase=trading cycle=6 open=2 errors=0 max_lag=-46s fleet_pnl=$-154.39
+2026-12-03 08:42:12 HEARTBEAT phase=trading cycle=11 open=2 errors=0 max_lag=-52s fleet_pnl=$-154.39
