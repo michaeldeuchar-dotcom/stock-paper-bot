@@ -9,3 +9,5 @@
 2026-12-03 08:49:11 ENTER orb_aapl short 5 AAPL @ 344.79 stop 346.69 tp 341.94 | ORB down: close 344.86 < 15-min low 345.62 (range 1.10%)
 2026-12-03 08:50:12 ENTER momentum_hhll_nvda long 13 NVDA @ 151.07 stop 150.47 tp 152.28 | 1h +1.61%, eff 17%, HH 2/3 HL 3/3, up/down vol 2.01x
 2026-12-03 08:52:11 HEARTBEAT phase=trading cycle=21 open=3 errors=0 max_lag=-42s fleet_pnl=$-159.43
+2026-12-03 08:57:12 HEARTBEAT phase=trading cycle=26 open=3 errors=0 max_lag=-50s fleet_pnl=$-159.43
+2026-12-03 09:02:12 HEARTBEAT phase=trading cycle=31 open=3 errors=0 max_lag=-25s fleet_pnl=$-159.43
