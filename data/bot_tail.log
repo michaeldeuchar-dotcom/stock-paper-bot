@@ -40,3 +40,8 @@
 2026-12-03 10:27:12 HEARTBEAT phase=trading cycle=116 open=3 errors=0 max_lag=12s fleet_pnl=$-144.89
 2026-12-03 10:30:12 EXIT  gap_fade_xom long 12 XOM @ 162.26 (time stop) pnl $+1.80
 2026-12-03 10:32:12 HEARTBEAT phase=trading cycle=121 open=2 errors=0 max_lag=-49s fleet_pnl=$-143.09
+2026-12-03 10:35:12 ENTER momentum_hhll_nvda short 13 NVDA @ 149.54 stop 150.14 tp 148.34 | 1h -1.20%, eff 18%, LL 2/3 LH 2/3, down/up vol 1.95x
+2026-12-03 10:35:12 ENTER trend_pullback_cat long 3 CAT @ 601.01 stop 599.80 tp 603.41 | 5m uptrend (EMA20>EMA50 by 0.29%), dipped to EMA20 600.38, green close
+2026-12-03 10:37:12 HEARTBEAT phase=trading cycle=126 open=4 errors=0 max_lag=-51s fleet_pnl=$-143.09
+2026-12-03 10:42:12 EXIT  trend_pullback_cat long 3 CAT @ 599.68 (stop) pnl $-3.97
+2026-12-03 10:42:12 HEARTBEAT phase=trading cycle=131 open=3 errors=0 max_lag=-43s fleet_pnl=$-147.05
